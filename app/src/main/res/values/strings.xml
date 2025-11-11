@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">TugasModul4</string>
+    <string name="string_nomer_telphone">Nomor Telepon</string>
+    <string name="string_open_nomer">Buka Nomor</string>
+    <string name="string_masukkan_url">Masukkan URL</string>
+    <string name="string_open_browser">Buka Browser</string>
+    <string name="string_buka_lokasi">Buka Lokasi</string>
+    <string name="string_open_location">Buka Lokasi</string>
+    <string name="string_masukkan_text">Masukkan Teks</string>
+    <string name="string_share_text">Bagikan Teks</string>
+</resources>
